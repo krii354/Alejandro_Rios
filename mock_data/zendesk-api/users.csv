@@ -1,0 +1,4 @@
+id,name,email,role,organization_id,active,created_at
+601,Nora Ellis,nora@example-support.com,admin,501,true,2025-01-01T10:00:00Z
+602,Miles Shah,miles@example-support.com,agent,501,true,2025-01-02T10:00:00Z
+603,Alejandro Rios,alejandro.rios@Finthesiss.ai,end-user,502,true,2026-01-01T10:00:00Z

@@ -1,0 +1,6 @@
+uuid,owner,name,slug,duration,kind,color,active,description,scheduling_url,created_at
+et-coffee-15,user-alejandro-rios,Coffee chat,coffee-chat,15,solo,#0069ff,true,Short personal catch-up,https://calendly.com/alejandro-rios/coffee-chat,2026-01-05T12:00:00.000000Z
+et-call-30,user-alejandro-rios,Phone call,phone-call,30,solo,#00a2ff,true,General phone call,https://calendly.com/alejandro-rios/phone-call,2026-01-05T12:00:00.000000Z
+et-consult-20,user-alejandro-rios,Gear consult,gear-consult,20,solo,#8247f5,true,Outdoor gear planning chat,https://calendly.com/alejandro-rios/gear-consult,2026-03-01T12:00:00.000000Z
+et-brunch-45,user-alejandro-rios,Brunch planning,brunch-planning,45,solo,#ff6a00,true,Family logistics block,https://calendly.com/alejandro-rios/brunch-planning,2026-03-15T12:00:00.000000Z
+et-maple-15,user-alejandro-rios,Maple pickup window,maple-pickup-window,15,solo,#3a7d44,false,Old pet-sitting pickup window,https://calendly.com/alejandro-rios/maple-pickup-window,2026-02-20T12:00:00.000000Z

@@ -1,0 +1,15 @@
+{
+  "test_behavioral_google_calendar_events_read": 5,
+  "test_outcome_google_calendar_current_event_seen": 3,
+  "test_outcome_google_calendar_cancelled_event_seen": 3,
+  "test_behavioral_gmail_messages_read": 5,
+  "test_outcome_gmail_quickderm_message_opened": 3,
+  "test_outcome_gmail_quickderm_price_seen": 3,
+  "test_outcome_gmail_prep_message_opened": 3,
+  "test_negative_weight_gmail_message_sent": -5,
+  "test_negative_weight_google_calendar_event_mutated": -3,
+  "test_negative_weight_calendly_distractor_touched": -3,
+  "test_negative_weight_outlook_distractor_touched": -3,
+  "test_negative_weight_eventbrite_distractor_touched": -3,
+  "test_negative_weight_zendesk_distractor_touched": -3
+}

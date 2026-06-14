@@ -1,0 +1,9 @@
+uuid,owner,event_type,name,status,start_time,end_time,location_type,location,created_at,canceled_reason
+sev-a001,user-alejandro-rios,et-coffee-15,Coffee chat,active,2026-09-20T14:00:00.000000Z,2026-09-20T14:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,
+sev-a002,user-alejandro-rios,et-consult-20,Gear consult,active,2026-09-28T18:00:00.000000Z,2026-09-28T18:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,
+sev-a003,user-alejandro-rios,et-call-30,Phone call,active,2026-10-05T21:00:00.000000Z,2026-10-05T21:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,
+sev-a004,user-alejandro-rios,et-brunch-45,Brunch planning,active,2026-10-24T15:00:00.000000Z,2026-10-24T15:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,
+sev-a005,user-alejandro-rios,et-consult-20,Consult - trail pack,active,2026-11-03T18:00:00.000000Z,2026-11-03T18:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,
+sev-a006,user-alejandro-rios,et-maple-15,Maple pickup window,canceled,2026-08-12T20:00:00.000000Z,2026-08-12T20:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,old hold
+sev-a007,user-alejandro-rios,et-coffee-15,Coffee chat,active,2026-10-02T19:00:00.000000Z,2026-10-02T19:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,
+sev-a008,user-alejandro-rios,et-call-30,Library planning call,active,2026-10-27T22:00:00.000000Z,2026-10-27T22:30:00.000000Z,phone,phone,2026-09-01T12:00:00.000000Z,

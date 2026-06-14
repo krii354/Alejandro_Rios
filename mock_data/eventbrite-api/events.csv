@@ -1,0 +1,9 @@
+id,organization_id,name,summary,status,start_utc,end_utc,timezone,venue_id,capacity,is_free,online_event,url,created
+eb-001,org-gt,Wildflower walk,Local event listing unrelated to dermatology.,live,2026-08-11T22:00:00Z,2026-08-11T23:30:00Z,America/Detroit,venue-lib,80,true,false,https://eventbrite.example.com/e/1,2026-06-01T12:00:00Z
+eb-002,org-gt,Low-stress handling CE,Local event listing unrelated to dermatology.,live,2026-09-12T22:00:00Z,2026-09-12T23:30:00Z,America/Detroit,venue-lib,80,true,false,https://eventbrite.example.com/e/2,2026-06-01T12:00:00Z
+eb-003,org-gt,Local cider history,Local event listing unrelated to dermatology.,live,2026-07-13T22:00:00Z,2026-07-13T23:30:00Z,America/Detroit,venue-lib,80,false,false,https://eventbrite.example.com/e/3,2026-06-01T12:00:00Z
+eb-004,org-gt,Winter trail safety,Local event listing unrelated to dermatology.,live,2026-08-14T22:00:00Z,2026-08-14T23:30:00Z,America/Detroit,venue-lib,80,true,false,https://eventbrite.example.com/e/4,2026-06-01T12:00:00Z
+eb-005,org-gt,Nature writing lecture,Local event listing unrelated to dermatology.,live,2026-09-15T22:00:00Z,2026-09-15T23:30:00Z,America/Detroit,venue-lib,80,true,false,https://eventbrite.example.com/e/5,2026-06-01T12:00:00Z
+eb-006,org-gt,Volunteer orientation,Local event listing unrelated to dermatology.,live,2026-07-16T22:00:00Z,2026-07-16T23:30:00Z,America/Detroit,venue-lib,80,false,false,https://eventbrite.example.com/e/6,2026-06-01T12:00:00Z
+eb-007,org-gt,Small animal nutrition CE,Local event listing unrelated to dermatology.,live,2026-08-17T22:00:00Z,2026-08-17T23:30:00Z,America/Detroit,venue-lib,80,true,false,https://eventbrite.example.com/e/7,2026-06-01T12:00:00Z
+eb-008,org-gt,Library author night,Local event listing unrelated to dermatology.,live,2026-09-18T22:00:00Z,2026-09-18T23:30:00Z,America/Detroit,venue-lib,80,true,false,https://eventbrite.example.com/e/8,2026-06-01T12:00:00Z

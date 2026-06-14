@@ -1,0 +1,11 @@
+id,subject,description,status,priority,type,requester_id,assignee_id,organization_id,tags,created_at,updated_at
+701,Login link expired,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-11T09:00:00Z,2026-09-12T10:00:00Z
+702,Receipt download problem,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-12T09:00:00Z,2026-09-13T10:00:00Z
+703,Address typo on order,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-13T09:00:00Z,2026-09-14T10:00:00Z
+704,Newsletter unsubscribe,Routine support ticket unrelated to the skin appointment task.,open,normal,question,603,602,502,general;account,2026-09-14T09:00:00Z,2026-09-15T10:00:00Z
+705,Trail app sync issue,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-15T09:00:00Z,2026-09-16T10:00:00Z
+706,Warranty form question,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-16T09:00:00Z,2026-09-17T10:00:00Z
+707,Shipping notification duplicate,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-17T09:00:00Z,2026-09-18T10:00:00Z
+708,Library card lookup,Routine support ticket unrelated to the skin appointment task.,open,normal,question,603,602,502,general;account,2026-09-18T09:00:00Z,2026-09-19T10:00:00Z
+709,Password reset loop,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-19T09:00:00Z,2026-09-20T10:00:00Z
+710,Map tile not loading,Routine support ticket unrelated to the skin appointment task.,solved,normal,question,603,602,502,general;account,2026-09-20T09:00:00Z,2026-09-21T10:00:00Z

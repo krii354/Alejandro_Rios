@@ -1,0 +1,9 @@
+id,event_id,ticket_class_id,name,email,status,checked_in,created
+att-eb-001,eb-001,tc-eb-001,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z
+att-eb-002,eb-002,tc-eb-002,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z
+att-eb-003,eb-003,tc-eb-003,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z
+att-eb-004,eb-004,tc-eb-004,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z
+att-eb-005,eb-005,tc-eb-005,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z
+att-eb-006,eb-006,tc-eb-006,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z
+att-eb-007,eb-007,tc-eb-007,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z
+att-eb-008,eb-008,tc-eb-008,Alejandro Rios,alejandro.rios@Finthesiss.ai,attending,false,2026-06-05T12:00:00Z

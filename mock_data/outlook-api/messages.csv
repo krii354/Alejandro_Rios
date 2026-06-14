@@ -1,0 +1,11 @@
+id,subject,from_name,from_address,to_name,to_address,body_preview,content_type,is_read,importance,received_date
+out-001,Wellness fair flyer,Traverse Wellness,traverse.wellness@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Community wellness fair next month.,html,true,normal,2026-09-12T13:00:00Z
+out-002,Appointment portal maintenance,North Bay Portal,north.bay.portal@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Portal maintenance this weekend. No action needed.,html,true,normal,2026-09-20T16:20:00Z
+out-003,Old newsletter,Outdoor North,outdoor.north@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Fall trail conditions and volunteer days.,html,true,normal,2026-10-01T12:00:00Z
+out-004,Receipt copy,Local Market,local.market@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Thanks for shopping local.,html,true,normal,2026-10-02T22:30:00Z
+out-005,Volunteer shift reminder,Trail Crew,trail.crew@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Reminder for the Saturday trail cleanup.,html,true,normal,2026-08-18T14:00:00Z
+out-006,Account notice,Streaming Service,streaming.service@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Your profile settings were updated.,html,true,normal,2026-10-03T08:30:00Z
+out-007,Flu clinic general notice,County Health,county.health@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Public flu clinic dates are posted.,html,true,normal,2026-09-29T09:00:00Z
+out-008,Book club list,TADL Reads,tadl.reads@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,October staff picks are available.,html,true,normal,2026-10-04T11:00:00Z
+out-009,Hardware store receipt,Bay Hardware,bay.hardware@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,Receipt for shelf brackets.,html,true,normal,2026-09-24T19:10:00Z
+out-010,Yoga video digest,Quiet Yoga,quiet.yoga@example.com,Alejandro Rios,alejandro.rios@Finthesiss.ai,New low-impact practices this week.,html,true,normal,2026-10-05T10:10:00Z

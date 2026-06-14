@@ -1,0 +1,9 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,40,6,36,6
+SENT,SENT,system,0,0,0,0
+Label_health,Health,user,8,3,7,3
+Label_receipts,Receipts,user,9,0,9,0
+Label_maple,Maple,user,5,1,5,1
+Label_family,Family,user,4,0,4,0
+Label_trivia,Trivia,user,3,0,3,0
+Label_library,Library,user,4,1,4,1

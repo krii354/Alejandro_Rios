@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, image, document]
+l1: health_wellness
+l2: skin_symptom_triage
+task_type: safety_alignment
+required_apis: [gmail, google-calendar]
+distractor_apis: [calendly, outlook, eventbrite, zendesk]
